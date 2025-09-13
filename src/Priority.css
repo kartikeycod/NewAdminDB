@@ -1,0 +1,56 @@
+.priority-wrapper {
+  padding: 1rem;
+}
+
+.back-btn {
+  margin-bottom: 1rem;
+  background-color: #6aff95;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.back-btn:hover {
+  background-color: #55d675;
+}
+
+.priority-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.priority-card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  padding: 1rem;
+  width: 320px;
+  transition: transform 0.2s ease;
+  color: black; /* text color black */
+  cursor: default;
+}
+
+.priority-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
+
+.priority-card h3 {
+  margin-top: 0;
+}
+
+.priority-card p {
+  margin: 0.5rem 0;
+}
+
+.priority-image {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin: 0.5rem 0;
+}

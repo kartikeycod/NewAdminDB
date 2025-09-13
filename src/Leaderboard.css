@@ -1,0 +1,98 @@
+.leaderboard-bg {
+  background: #e6f5fd;
+  padding: 2rem 0.5rem 2rem 0.5rem;
+  min-height: 100vh;
+  max-width: 600px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.leaderboard-title {
+  font-size: 1.7rem;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  justify-content: left;
+}
+
+.back-btn {
+  margin-bottom: 1rem;
+  background-color: #6bc1ff;
+  border: none;
+  padding: 0.5rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+  transition: background-color 0.2s ease;
+  font-size: 1rem;
+}
+
+.back-btn:hover {
+  background-color: #4a90e2;
+}
+
+.leaderboard-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.leaderboard-row {
+  display: flex;
+  align-items: center;
+  background: rgba(255,255,255,0.80);
+  border-radius: 30px;
+  padding: 0.9rem 1.3rem;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+  gap: 2rem;
+  min-width: 320px;
+}
+
+.rank-col {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #bf9214;
+  width: 2.1rem;
+  text-align: right;
+}
+
+.photo-name-col {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex: 1;
+}
+
+.avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.name {
+  font-weight: 700;
+  font-size: 1rem;
+  color: #181818;
+}
+
+.role {
+  font-size: 0.9rem;
+  color: #3496dd;
+}
+
+.report-count {
+  width: 6rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.reports-green {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #34b233;
+}
